@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm currently getting familiar with the big world of coding to make a transition from a hardware technical writer to a software technical writer. Github and this README is my introduction.
 <!--
 **carrose94/carrose94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
